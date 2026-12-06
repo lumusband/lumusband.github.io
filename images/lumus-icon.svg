@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="lumus-title lumus-desc">
+  <title id="lumus-title">Lumus app icon</title>
+  <desc id="lumus-desc">An angular blue-to-violet L on a rounded midnight-blue square, inspired by the Lumus wordmark.</desc>
+  <defs>
+    <linearGradient id="lumus-tile-fill" x2="1" y2="1">
+      <stop stop-color="#071525"/>
+      <stop offset="1" stop-color="#211b43"/>
+    </linearGradient>
+    <linearGradient id="lumus-letter-fill" gradientUnits="userSpaceOnUse" x1="148" y1="128" x2="368" y2="352">
+      <stop stop-color="#2f9cff"/>
+      <stop offset="1" stop-color="#a678ff"/>
+    </linearGradient>
+  </defs>
+  <g id="lumus-background" inkscape:groupmode="layer" inkscape:label="Background">
+    <rect width="512" height="512" rx="112" fill="url(#lumus-tile-fill)"/>
+  </g>
+  <g id="lumus-letter" inkscape:groupmode="layer" inkscape:label="L monogram">
+    <path d="M148 128 228 108V308L368 272V352L148 408Z" fill="url(#lumus-letter-fill)"/>
+  </g>
+</svg>

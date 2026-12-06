@@ -8,10 +8,12 @@
 <meta content="Lumus is a high-energy 5-piece cover band bringing live music to weddings, festivals, clubs, and private events." name="description"/>
 <meta content="#071525" name="theme-color"/>
 <!-- If you ever move off GitHub Pages, update these URLs (favicons + share image) to your new domain. -->
-<link href="images/favicon.png" rel="icon" type="image/png"/>
-<link href="images/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
-<link href="images/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
-<link href="images/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="images/lumus-icon.svg" rel="icon" sizes="any" type="image/svg+xml"/>
+<link href="images/lumus-icon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="images/lumus-icon-16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="images/lumus-icon-180.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="site.webmanifest" rel="manifest"/>
+<meta content="Lumus" name="apple-mobile-web-app-title"/>
 <meta content="Lumus - Live Cover Band" property="og:title"/>
 <meta content="High-energy 5-piece cover band in Maine. Big harmonies, punchy grooves, and a packed dance floor." property="og:description"/>
 <meta content="website" property="og:type"/>
@@ -102,6 +104,13 @@
         align-items: center;
         gap: 0.6rem;
         text-decoration: none;
+      }
+
+      .logo-icon {
+        display: block;
+        width: 44px;
+        height: 44px;
+        flex-shrink: 0;
       }
 
       nav ul {
@@ -774,6 +783,7 @@
 <header>
 <nav>
 <a aria-label="Lumus band home" class="logo-link" href="index.html">
+<img alt="" aria-hidden="true" class="logo-icon" decoding="async" height="44" src="images/lumus-icon.svg" width="44"/>
 <span class="logo">LUMUS</span>
 </a>
 <button aria-controls="primaryNav" aria-expanded="false" class="menu-btn" id="menuBtn" type="button">
@@ -997,3 +1007,4 @@
 <!-- Pages deployment retry: remove Halloween bat -->
 </body>
 </html>
+
